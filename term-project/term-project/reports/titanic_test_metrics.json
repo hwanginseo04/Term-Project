@@ -1,0 +1,23 @@
+{
+  "accuracy": 0.8779904306220095,
+  "recall": 0.8581560283687943,
+  "precision": 0.7960526315789473,
+  "f1": 0.825938566552901,
+  "auroc": 0.9442865555470211,
+  "pr_auc": 0.8913802653914141,
+  "tn": 246,
+  "fp": 31,
+  "fn": 20,
+  "tp": 121,
+  "selected_model": "XGBoost",
+  "best_params": {
+    "clf__subsample": 0.85,
+    "clf__n_estimators": 300,
+    "clf__max_depth": 5,
+    "clf__learning_rate": 0.03,
+    "clf__colsample_bytree": 0.7
+  },
+  "cv_f1_after_tuning": 0.7915594329093112,
+  "test_rows": 418,
+  "note": "정답은 genderclassmodel.csv(성별·등급 기반 규칙 모델 출력)이며 실제 생존 라벨이 아닙니다."
+}
