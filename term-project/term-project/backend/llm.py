@@ -19,7 +19,7 @@ def get_llm(temperature: float = 0.3):
     if not key:
         raise ReplyError("config_error", "GOOGLE_API_KEY(GEMINI_API_KEY)가 설정되지 않았습니다.")
     from langchain_google_genai import ChatGoogleGenerativeAI
-    return ChatGoogleGenerativeAI(model=os.getenv("GEMINI_MODEL", "gemini-2.5-flash"), google_api_key=key,
+    return ChatGoogleGenerativeAI(model=os.getenv("GEMINI_MODEL", "gemini-3.5-flash"), google_api_key=key,
                                   temperature=temperature, timeout=int(os.getenv("LLM_TIMEOUT", "40")), max_retries=1)
 
 
