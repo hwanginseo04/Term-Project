@@ -5,11 +5,12 @@ python-multipart==0.0.34
 python-dotenv==1.2.4
 requests==2.34.2
 streamlit==1.68.0
-langchain==0.3.27
-langchain-core==0.3.86
-langchain-community==0.3.27
-langchain-text-splitters==0.3.11
-langchain-google-genai==2.1.12
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-google-genai
+langchain-classic
 faiss-cpu==1.16.1
 pypdf==6.17.0
 numpy==2.5.4
@@ -24,4 +25,3 @@ torchvision>=0.17
 ultralytics>=8.3
 pytest==9.2.0
 httpx==0.29.0
-langchain-classic
